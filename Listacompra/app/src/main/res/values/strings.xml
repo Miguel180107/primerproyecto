@@ -1,0 +1,31 @@
+<resources>
+
+    <string name="app_name">Lista de la compra</string>
+    <string name="app_title">Mi lista de la compra</string>
+
+    <string name="select_product">Selecciona un producto:</string>
+    <string name="product_name">Nombre del artículo</string>
+    <string name="quantity">Cantidad</string>
+    <string name="shopping_list">Lista de productos</string>
+
+    <string name="add">Añadir</string>
+    <string name="delete">Eliminar</string>
+
+    <string name="product_image">Imagen del producto</string>
+
+    <string name="fill_fields">Rellena todos los campos</string>
+    <string name="invalid_quantity">La cantidad debe ser mayor que cero</string>
+    <string name="product_added">Producto añadido correctamente</string>
+    <string name="product_deleted">Producto eliminado</string>
+
+    <string name="context_menu">Opciones del producto</string>
+
+    <string-array name="productos">
+        <item>Manzana</item>
+        <item>Leche</item>
+        <item>Pan</item>
+        <item>Agua</item>
+        <item>Arroz</item>
+    </string-array>
+
+</resources>
