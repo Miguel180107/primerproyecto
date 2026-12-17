@@ -1,8 +1,12 @@
 package com.example.menutema5;
 
 import android.os.Bundle;
+import android.view.ContextMenu;
 import android.view.Menu;
+import android.view.MenuInflater;
 import android.view.MenuItem;
+import android.view.View;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
@@ -22,12 +26,12 @@ public class MainActivity extends AppCompatActivity {
             EdgeToEdge.enable(this);
             setContentView(R.layout.activity_main);
 
-            // Asociamos el menú contextual al TextView
+
             TextView etiqueta = findViewById(R.id.textview);
             registerForContextMenu(etiqueta);
         }
 
-        // ---- MENÚ DE OPCIONES (barra superior) ----
+
         @Override
         public boolean onCreateOptionsMenu(Menu menu) {
             getMenuInflater().inflate(R.menu.options_menu, menu);
@@ -53,7 +57,7 @@ public class MainActivity extends AppCompatActivity {
             return super.onOptionsItemSelected(item);
         }
 
-        // ---- MENÚ CONTEXTUAL (pulsación larga) ----
+
         @Override
         public void onCreateContextMenu(ContextMenu menu, View v, ContextMenu.ContextMenuInfo menuInfo) {
             super.onCreateContextMenu(menu, v, menuInfo);
